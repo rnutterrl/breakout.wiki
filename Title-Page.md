@@ -1,4 +1,4 @@
-1. Final Project: Breakout,
+Final Project: Breakout,
 ***
 
 Department of Electrical Computer Engineering, 
