@@ -1,1 +1,1 @@
-/
+Our game is based on the Atari game Breakout, that utilizes four different modules. Each module controlling a different aspect of the game. The first module is the graphics. This module has many variables that control everything you see on screen. This module contains the size of each block, the number of rows and columns, the spacing of each block in the x and y direction, as well as the staring position of each block. The colors of the block are also controlled in this module. 
