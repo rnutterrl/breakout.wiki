@@ -6,4 +6,4 @@ The game_logic module implements the game state and the physics engine that make
 ![IMG_8410](https://github.com/user-attachments/assets/081c48fe-0110-4db1-8a83-c31860416811)
 
 
-The vga_controller module is what synchronizes all of the signals required to drive the VGA monitor at the desired resolution and refresh rate. The h_count and v_count are the most important variables in this module. 
+The vga_controller module is what synchronizes all of the signals required to drive the VGA monitor at the desired resolution and refresh rate. The h_count and v_count are the most important variables in this module. These functions are able to keep track of the position of the VGA timing and without it, the game would not function. The hsync and vsynce are used to tell when to start a new line and to start a new frame. 
