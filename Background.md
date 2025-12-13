@@ -16,10 +16,10 @@ The main challenge of this project was creating a fully functional video game sy
 
 The implementation of this project required addressing several interconnected technical challenges: VGA display interface, real-time graphics rendering, game physics and logic, and user interaction handling. 
 
-VGA Display Technology
+VGA Display Technology:
 VGA (Video Graphic Array) is an analog video display standard introduced by IBM in 1987 that remains widely supported on modern displays and FPGA development boards. Understanding VGA is essential to this project because the FPGA must generate precisely timed signals to produce a stable image. 
 
-Game Logic Challenges 
+Game Logic Challenges:
 Implementing Breakout in hardware requires solving several specific problems; collision detection, physics simulation, frame-rate managements and input synchronization. The collision detection system must check whether the ball intersects with the paddle, walls, or any of 40 individual blocks. In hardware, these checks happen combinatorically in parallel but must complete within a single clock cycle to maintain timing. Physics simulation keeps the ball with constant velocity, bounce off surfaces at appropriate angles, and respond to collisions. The system must track both position and velocity for the ball. Frame-rate management keeps the game logic update at a constant rate. This requires a frame tick generator to trigger updates at appropriate intervals. Input synchronization controls the synchronization between the button on the DE1-SoC board to the system clock for detection. 
 
 The final challenge is integrating these components into a cohesive system where timing is maintained, signals are properly synchronized, and data flows correctly between modules. The top module must generate appropriate clock signals, instantiate and connect all submodules and synchronize external inputs to system clock. This modular approach allows each component to be developed and tested independently while ensuring they work together as a complete system.
