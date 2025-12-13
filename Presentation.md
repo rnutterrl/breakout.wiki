@@ -11,7 +11,7 @@ This is what happens when you lose the game. You lose the game when the ball goe
 
 https://github.com/user-attachments/assets/09876e98-4593-40fd-8357-b7fd22f261d7
 
-This is what happens when all of the blocks are cleared off the screen. 
+This is what happens when all of the blocks are cleared off the screen, you have completed the game.
 
 ![IMG_2047](https://github.com/user-attachments/assets/c1890ec8-166f-4aac-ab18-ed45f83cc31e)
 
